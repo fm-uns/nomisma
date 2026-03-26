@@ -14,7 +14,7 @@ venv.bak/
 .venv/
 
 # Project Specific - Data Cache
-# As per Tech_Spec.md, data_cache should not be exposed
+# data_cache should not be exposed
 data_cache/
 
 # Jupyter Notebook
@@ -32,3 +32,8 @@ data_cache/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Development Resources
+PRD.md
+Tech_Spec.md
+IPC.ipynb
