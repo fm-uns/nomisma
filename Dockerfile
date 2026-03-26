@@ -18,6 +18,14 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the rest of the application code
 COPY . .
 
+# --- HACK PARA ELIMINAR EL TÍTULO "Streamlit" DURANTE LA CARGA ---
+RUN python -c "import os, streamlit; \
+    path = os.path.join(os.path.dirname(streamlit.__file__), 'static', 'index.html'); \
+    with open(path, 'r', encoding='utf-8') as f: content = f.read(); \
+    content = content.replace('<title>Streamlit</title>', '<title>Nomisma</title>'); \
+    with open(path, 'w', encoding='utf-8') as f: f.write(content);"
+# -----------------------------------------------------------------
+
 # Create a non-root user and give permissions to /app
 RUN useradd -m nomisma_user && chown -R nomisma_user:nomisma_user /app
 

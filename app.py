@@ -36,6 +36,9 @@ def get_base64_of_bin_file(bin_file):
 # CSS personalizado
 st.markdown("""
     <style>
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
     .main {
         padding: 1rem;
     }
