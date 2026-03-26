@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Específicos del proyecto
+data_cache/
+
+# IDEs y editores
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Archivos de desarrollo y documentación
+PRD.md
+Tech_Spec.md
+ejecutar.txt
+
+# Archivos de OS
+.DS_Store
+Thumbs.db
+desktop.ini
